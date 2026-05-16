@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+header{
+    background-color: #F3D7B7;
+    padding-bottom: 250px;
+}
+.container-header{
+    max-width: 95%;
+    margin: 0 auto;
+}
+nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 23px 0 130px;
+}
+ul{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+
+    
+}
+li{
+    color: black;
+}
+.showcase-left{
+    width: 464px;
+}
+.paragraf-1{
+    font-weight: 700;
+    font-size: 64px;
+}
+.paragraf-2{
+    font-weight: 400;
+    margin: 47px 0;
+}
+.button1{
+    background-color: #0A775F;
+    padding: 16px 24px;
+    color: white;
+    border-radius: 100px;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+.showcase{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.showcase-img-1{
+position: absolute;
+top: -25%;
+right: 30%;
+z-index: 1;
+}
+.showcase-img-2{
+    position: absolute;
+    right: -3%;
+    top: 0;
+}
+.showcase-img-1:hover{
+    transform: rotate(360deg);
+    transition: ease-in-out 0.8s;
+}
+
+.container-main{
+    max-width: 60%;
+    margin: 0 auto;
+}
+h1{
+    text-align: center;
+    padding: 160px 0 42px;
+    font-weight: 700;
+    font-size: 35px;
+}
+.paragraf-3{
+    width: 289px;
+    padding-top: 10px;
+    font-weight: 500;
+    font-size: 18px;
+}
+.cards-main{
+    display: flex;
+    padding-bottom: 120px;
+    align-items: center;
+}
+h2{
+    font-weight: 600;
+    font-size: 34px;
+}
+.card-2{
+    margin-left: 170px;
+}
+
+
+.cards-main-2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 120px;
+}
+
+
+.paragraf-4{
+    padding-top: 10px;
+    font-weight: 500;
+    font-size: 18px;
+    max-width: 300px;
+}
+.card-3{
+    margin-left: 140px;
+}
+.card-1{
+    margin-right: 90px;
+}
+
+footer{
+    background-color: #F3D7B7;
+}
+.container-footer{
+    max-width: 95%;
+    margin: 0 auto;
+}
+.salom{
+    padding: 70px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.div-3{
+    gap: 30px;
+    display: flex;
+    align-items: center;
+}
